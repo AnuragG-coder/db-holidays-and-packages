@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://db-holidays-and-packages.netlify.app/sitemap.xml
